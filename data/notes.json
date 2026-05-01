@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1777650373103",
+    "title": "Buy Groceries",
+    "body": "Get eggs, bread, and milk from the market",
+    "timeCreated": "3:46:13 pm"
+  },
+  {
+    "id": "1777650399294",
+    "title": "Weekly Goals",
+    "body": "Finish the Notes API, push to GitHub, start learning MongoDB and other databases",
+    "timeCreated": "3:46:39 pm"
+  },
+  {
+    "id": "1777650412248",
+    "title": "Workout Plan",
+    "body": "Monday chest, Wednesday back, Friday legs, rest on weekends",
+    "timeCreated": "3:46:52 pm"
+  },
+  {
+    "id": "1777650423131",
+    "title": "Project Ideas",
+    "body": "Build a weather app, a todo list, and a notes API",
+    "timeCreated": "3:47:03 pm"
+  },
+  {
+    "id": "1777650431656",
+    "title": "Books To Read",
+    "body": "Atomic Habits, Clean Code, The Pragmatic Programmer",
+    "timeCreated": "3:47:11 pm"
+  },
+  {
+    "id": "1777650443145",
+    "title": "Weekly Goals",
+    "body": "Finish the Notes API, push to GitHub, start learning MongoDB",
+    "timeCreated": "3:47:23 pm"
+  }
+]
